@@ -1,5 +1,7 @@
 # Monitora · Monitoramento Unimed Natal
 
+🔗 **Acesse o painel:** https://felipemechatronics.github.io/UnimedNatal/
+
 Painel público de consulta, publicado pela **Monitora**, com três frentes:
 
 1. **Mapa da saúde no RN** — unidades de saúde sobre os 167 municípios, com camadas de população, renda domiciliar per capita e faixa etária (IBGE, Censo 2022).
